@@ -886,6 +886,173 @@
     "prerequisite_lessons": []
   },
   {
+    "title": "Computational Research Methods",
+    "description": "Curriculum for a research methods course that begins with basic python programming and builds up to learning to use cheminformatics libraries and build machine learning models.",
+    "expanded_description": "A seven-lesson module, built on Jupyter notebooks, that takes chemistry students from no programming experience to building machine learning models that predict molecular solubility. Students start with Python basics, then learn to parse computational chemistry output files, work with tabular data and plots, represent molecules with SMILES and RDKit, build and explore datasets with pandas and seaborn, and finish by training linear regression and random forest models with scikit-learn.\n\nThe module is meant for an undergraduate chemistry research methods course or lab. Each lesson fills about one weekly lab session (roughly 2–3 hours) and ends with a short activity that students turn in as that week's lab report.\n",
+    "programming_skill": "None",
+    "primary_course": "Foundational Module",
+    "also_for": [
+      "Physical Chemistry",
+      "Materials Science"
+    ],
+    "authors": [
+      "Prof. Ashley Ringer McDonald",
+      "Prof. Bonnie Hall"
+    ],
+    "estimated_time": "20 hours",
+    "format": "Multi-Part Module",
+    "instructor_email": "armcdona@calpoly.edu",
+    "student_level": "Undergraduate - First Year",
+    "students_piloted": 125,
+    "instructor_notes": "Additional context for instructors using this lesson:\n\n- These lessons assume fundamental knowledge of chemistry principles, equivilent to what would be learned in an undergraduate general chemistry course.  \nTiming notes:\n- Each lesson is designed for a 2-3 hour class period.\n",
+    "public_repo_url": "https://github.com/act-cms/cheminfo-ML-research-methods",
+    "materials": [
+      {
+        "title": "Part 1: Introduction to Python",
+        "description": "Python syntax, variables, f-string printing, data types, functions, lists and slicing, `for` loops, and `if` statements.",
+        "type": "notebook",
+        "duration": "3 hours",
+        "github_url": "https://github.com/act-cms/cheminfo-ML-research-methods/blob/main/01_python-basics/student.ipynb",
+        "objectives": [
+          "Assign values to variables and use the print function to check how code is working",
+          "Call functions and work with Python data types, lists, and slices",
+          "Use a for loop to perform the same action on all the items in a list",
+          "Use the append function to build new lists in for loops",
+          "Use if statements to make choices in code"
+        ],
+        "chemcompute_url": "https://chemcompute.org/jupyterhub_internal/hub/user-redirect/git-pull?repo=https%3A//github.com/act-cms/cheminfo-ML-research-methods&branch=main&urlpath=lab/tree/cheminfo-ML-research-methods/01_python-basics/student.ipynb"
+      },
+      {
+        "title": "Part 2: Processing Files",
+        "description": "Reading computational chemistry output files, searching lines for patterns, splitting strings and casting them to numbers, processing many files at once with `glob`, and writing results to a file.",
+        "type": "notebook",
+        "duration": "3 hours",
+        "github_url": "https://github.com/act-cms/cheminfo-ML-research-methods/blob/main/02_processing-files/student.ipynb",
+        "objectives": [
+          "Read information from standard chemistry data files into Python",
+          "Use for loops and if statements to search for information in files",
+          "Split strings and convert (cast) them to numeric types",
+          "Process many output files at once using the glob library",
+          "Write extracted information to files"
+        ],
+        "chemcompute_url": "https://chemcompute.org/jupyterhub_internal/hub/user-redirect/git-pull?repo=https%3A//github.com/act-cms/cheminfo-ML-research-methods&branch=main&urlpath=lab/tree/cheminfo-ML-research-methods/02_processing-files/student.ipynb"
+      },
+      {
+        "title": "Part 3: Working with Tabular Data and Plotting",
+        "description": "Loading CSV data into NumPy arrays, indexing and slicing 2D arrays, broadcasting, comparing lists with arrays, and making labeled plots with matplotlib, including figures with several datasets.",
+        "type": "notebook",
+        "duration": "3 hours",
+        "github_url": "https://github.com/act-cms/cheminfo-ML-research-methods/blob/main/03_data-and-plotting/student.ipynb",
+        "objectives": [
+          "Read data from CSV files into NumPy arrays",
+          "Access data in NumPy arrays by indexing and slicing",
+          "Use broadcasting to calculate quantities in NumPy",
+          "Make properly labeled plots of data with matplotlib"
+        ],
+        "chemcompute_url": "https://chemcompute.org/jupyterhub_internal/hub/user-redirect/git-pull?repo=https%3A//github.com/act-cms/cheminfo-ML-research-methods&branch=main&urlpath=lab/tree/cheminfo-ML-research-methods/03_data-and-plotting/student.ipynb"
+      },
+      {
+        "title": "Part 4: SMILES and RDKit Molecules",
+        "description": "How molecules are represented digitally, writing SMILES strings (atoms, bonds, branches, rings), common molecular file formats, and creating, drawing, and editing molecules with RDKit.",
+        "type": "notebook",
+        "duration": "3 hours",
+        "github_url": "https://github.com/act-cms/cheminfo-ML-research-methods/blob/main/04_smiles-rdkit/student.ipynb",
+        "objectives": [
+          "Convert molecules from chemical formulas and structures to SMILES strings",
+          "Identify common molecular file formats",
+          "Use RDKit to create, draw, and edit molecules in Python"
+        ],
+        "chemcompute_url": "https://chemcompute.org/jupyterhub_internal/hub/user-redirect/git-pull?repo=https%3A//github.com/act-cms/cheminfo-ML-research-methods&branch=main&urlpath=lab/tree/cheminfo-ML-research-methods/04_smiles-rdkit/student.ipynb"
+      },
+      {
+        "title": "Part 5: Using RDKit to Build a Dataset",
+        "description": "Lab activity that pulls the earlier skills together. Students read SMILES for the 20 amino acids from a file, calculate RDKit descriptors (heavy atom count, molecular weight, and one of their choice), and write the results to a CSV file.",
+        "type": "notebook",
+        "duration": "2 hours",
+        "github_url": "https://github.com/act-cms/cheminfo-ML-research-methods/blob/main/05_rdkit-dataset/student.ipynb",
+        "objectives": [
+          "Read SMILES strings from a text file and create RDKit molecules",
+          "Calculate molecular descriptors with RDKit",
+          "Write a molecular dataset to a CSV file"
+        ],
+        "chemcompute_url": "https://chemcompute.org/jupyterhub_internal/hub/user-redirect/git-pull?repo=https%3A//github.com/act-cms/cheminfo-ML-research-methods&branch=main&urlpath=lab/tree/cheminfo-ML-research-methods/05_rdkit-dataset/student.ipynb"
+      },
+      {
+        "title": "Part 6: Examining and Visualizing Data",
+        "description": "Loading and exploring data with pandas DataFrames, accessing rows and columns, vectorized calculations and `.apply`, using RDKit functions on DataFrames, and visualizing data and correlation matrices with seaborn.",
+        "type": "notebook",
+        "duration": "3 hours",
+        "github_url": "https://github.com/act-cms/cheminfo-ML-research-methods/blob/main/06_pandas-seaborn/student.ipynb",
+        "objectives": [
+          "Load and explore data with pandas DataFrames",
+          "Perform calculations on DataFrame columns without for loops, including with .apply",
+          "Apply RDKit functions to columns of SMILES in a DataFrame",
+          "Visualize data and correlations with seaborn"
+        ],
+        "chemcompute_url": "https://chemcompute.org/jupyterhub_internal/hub/user-redirect/git-pull?repo=https%3A//github.com/act-cms/cheminfo-ML-research-methods&branch=main&urlpath=lab/tree/cheminfo-ML-research-methods/06_pandas-seaborn/student.ipynb"
+      },
+      {
+        "title": "Part 7: Building a Machine Learning Model to Predict Solubility",
+        "description": "Generating molecular descriptors from SMILES with RDKit, exploratory data analysis, train/test splits, and feature scaling. Students build linear regression and random forest regression models for logS and a random forest classifier for soluble vs. insoluble, and evaluate them with RMSE, R², accuracy, precision, recall, and K-fold cross-validation.",
+        "type": "notebook",
+        "duration": "3 hours",
+        "github_url": "https://github.com/act-cms/cheminfo-ML-research-methods/blob/main/07_machine-learning/student.ipynb",
+        "objectives": [
+          "Generate a cheminformatics dataset with RDKit starting from a list of SMILES",
+          "Split data into training and testing sets and scale features",
+          "Train a random forest regression model and compare its performance to a linear regression model",
+          "Train a random forest classification model and evaluate it with accuracy, precision, and recall"
+        ],
+        "chemcompute_url": "https://chemcompute.org/jupyterhub_internal/hub/user-redirect/git-pull?repo=https%3A//github.com/act-cms/cheminfo-ML-research-methods&branch=main&urlpath=lab/tree/cheminfo-ML-research-methods/07_machine-learning/student.ipynb"
+      }
+    ],
+    "scientific_objectives": [
+      "Extract energies and other results from quantum chemistry and molecular dynamics output files",
+      "Represent molecules digitally with SMILES strings and common molecular file formats",
+      "Calculate molecular descriptors (e.g., molecular weight, heavy atom count, TPSA) from molecular structure",
+      "Relate molecular structure and properties to aqueous solubility",
+      "Explore trends and correlations in chemical datasets such as periodic table data",
+      "Build and evaluate machine learning models that predict molecular properties"
+    ],
+    "cyberinfrastructure_objectives": [
+      "Write and execute Python code in Jupyter notebooks",
+      "Use variables, functions, lists, for loops, and if statements",
+      "Read, parse, and write data files with Python",
+      "Analyze tabular data with NumPy and pandas",
+      "Create labeled plots with matplotlib and seaborn",
+      "Create and manipulate molecules with RDKit",
+      "Train and evaluate regression and classification models with scikit-learn"
+    ],
+    "scientific_prerequisites": [
+      "General chemistry",
+      "Basic understanding of molecular structure"
+    ],
+    "programming_prerequisites": [
+      "No prior programming experience required"
+    ],
+    "platforms": [
+      "Local Installation",
+      "ChemCompute"
+    ],
+    "recommended_platform": "ChemCompute",
+    "tags": [
+      "python",
+      "jupyter",
+      "data-analysis",
+      "visualization",
+      "cheminformatics",
+      "rdkit",
+      "machine-learning",
+      "research-methods"
+    ],
+    "id": "research-methods-cheminfo-ML",
+    "instructor_repo": "act-cms/instructor-materials",
+    "instructor_repo_path": "research-methods-cheminfo-ML",
+    "chemcompute_launch": "https://chemcompute.org/jupyterhub_internal/hub/user-redirect/git-pull?repo=https%3A//github.com/act-cms/cheminfo-ML-research-methods&branch=main&urlpath=lab/tree/cheminfo-ML-research-methods/",
+    "learning_paths": [],
+    "prerequisite_lessons": []
+  },
+  {
     "title": "Computational UV-vis Spectroscopy of Food Dyes",
     "description": "Use TDDFT in Turbomole/TmoleX on an HPC cluster to predict the UV-vis spectra and colors of three candidate molecules and identify which one is the Red-40 dye by comparison to experiment.",
     "expanded_description": "Food dyes are colored because they absorb specific wavelengths of visible\nlight. In this lesson students use time-dependent density functional theory\n(TDDFT) in the Turbomole program, driven through the TmoleX GUI and run on a\nhigh-performance computing (HPC) cluster, to predict the UV-vis spectra and\ncolors of three candidate structures (A, B, C) and decide which one is the\nRed-40 (Allura Red) dye, whose absorption maximum in aqueous solution lies\nnear 504 nm.\n\nAlong the way students set up a realistic solution-phase calculation: a\ndef2-TZVPD basis set, a molecular charge of -2, and COSMO\nimplicit solvation for water. They submit the job to a cluster queue through\nOpen OnDemand, compute the spectrum and predicted color, and compare against\nexperimental reference data. The lesson mirrors how chemists screen candidate\nmolecules computationally before committing to synthesis, and connects the\nsize of a π-conjugated system to absorption wavelengths. It can be paired\nwith instructor chosen wet-lab components such as quantitative analysis via\nBeer's law. No programming is required and the workflow is entirely GUI-based.\n",
